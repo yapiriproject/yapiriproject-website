@@ -832,3 +832,86 @@ body.reveal-ready .reveal.visible { opacity:1; transform:none; }
 .play-btn:hover, .play-btn:focus-visible { border-color:var(--gold-light); background:var(--cream); outline:none; box-shadow:0 0 0 3px rgba(201,162,39,.18); }
 .play-btn.playing { background:var(--forest); color:#fff; border-color:var(--forest); }
 .ipa + .play-btn { margin-left:10px; }
+
+/* ===== Homepage v2 (Dec 2026) =====
+   Paste this whole block at the very END of assets/css/styles.css.
+   It overrides earlier rules, so keep it last. If you already pasted the earlier
+   "Homepage hero refinements" block, delete that block and paste this one instead. */
+
+/* One title size for the whole site: every page's main title and every section title use --title-size.
+   Change it here and they all follow.
+   Before: the hero went up to 6.3rem and section titles up to 4.4rem, with -0.05em / -0.035em tracking,
+   so letters touched and the section titles were louder than the page's main title. */
+:root { --title-size: clamp(2.3rem, 3.7vw, 3.1rem); }
+@media (max-width: 720px) { :root { --title-size: clamp(2rem, 9vw, 2.5rem); } }
+
+.hero h1,
+.page-hero h1, .page-hero-slim h1,
+.section-title, .section-title.small,
+.learning-home .section-title, .contribution-section .section-title, .future-section .section-title,
+.cta-panel h2, .content-main h2 {
+  font-size: var(--title-size);
+  line-height: 1.12;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+}
+.hero h1 { max-width: 720px; }
+.hero h1 em { display: block; margin-top: .12em; }   /* second sentence starts on its own line */
+
+/* Word of the day card */
+.hero-panel-head { gap: 12px; flex-wrap: wrap; }
+.hero-panel .word-card { display: flex; flex-direction: column; min-height: 340px; transition: opacity .2s ease; }
+.hero-panel .word-card.is-loading { opacity: .6; }
+.hero-panel .word-script[hidden] { display: none; }
+.hero-panel .word-roman { overflow-wrap: anywhere; }
+.hero-panel .word-roman sup { margin-left: 2px; color: var(--gold); font-size: .6em; }
+.hero-panel .word-example[hidden] { display: none; }
+.hero-panel .word-example span { display: block; }
+.hero-panel .word-example-en { margin-top: 2px; color: var(--muted); }
+.hero-panel .word-example-en:empty { display: none; }
+.word-link { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 18px; color: var(--forest); font-weight: 900; }
+.word-link:hover .icon-arrow { transform: translateX(4px); }
+.word-link:focus-visible { outline: 3px solid rgba(200,139,58,.45); outline-offset: 4px; border-radius: 6px; }
+
+/* "Next word" was dark text on the dark panel, so it looked disabled. */
+.hero-panel .btn-outline { color: var(--white); border-color: rgba(255,255,255,.4); }
+.hero-panel .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,.1); }
+.hero-panel .btn-outline:focus-visible { outline: 3px solid rgba(239,215,174,.6); outline-offset: 3px; }
+.hero-panel .btn[hidden], .hero-panel .dot-row[hidden] { display: none; }
+
+@media (max-width: 1040px) {
+  .hero-panel .word-card { min-height: 0; }
+}
+
+/* Numbers strip: three linked facts instead of four slogans */
+.stats-grid-3 { grid-template-columns: repeat(3, 1fr); }
+a.stat { display: block; transition: background var(--transition); }
+a.stat:hover { background: rgba(255,255,255,.55); }
+a.stat:focus-visible { outline: 3px solid rgba(200,139,58,.45); outline-offset: -3px; }
+.stats-grid-3 .stat strong { font-size: clamp(1.7rem, 3vw, 2.1rem); }
+@media (max-width: 1040px) {
+  .stats-grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .stats-grid-3 .stat:nth-child(2) { border-right: 1px solid rgba(23,53,46,.1); }
+}
+@media (max-width: 720px) {
+  .stats-grid-3 { grid-template-columns: 1fr; }
+  .stats-grid-3 .stat { padding: 20px 6px; border-right: 0; border-bottom: 1px solid rgba(23,53,46,.1); }
+  .stats-grid-3 .stat:nth-child(2) { border-right: 0; }
+  .stats-grid-3 .stat:last-child { border-bottom: 0; }
+}
+
+/* Learn + script section */
+.script-proof { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.script-proof span { padding: 8px 12px; border: 1px solid rgba(239,215,174,.35); border-radius: 999px; color: var(--gold-light); font-size: .78rem; font-weight: 900; }
+
+/* Tools: only what exists today */
+.tools-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 44px; }
+.tools-duo .tool-card { min-height: 0; }
+.tools-duo .tool-card .progress-status { margin-top: 20px; }
+.tools-duo .tool-card h3 { margin-top: 14px; }
+.tools-planned { margin: 26px 0 0; color: var(--muted); font-size: .95rem; }
+@media (max-width: 720px) { .tools-duo { grid-template-columns: 1fr; } }
+
+/* Contribute: space above the button, and centre the shorter list against the copy */
+.contribution-grid { align-items: center; }
+.contribution-section .btn { margin-top: 28px; }
