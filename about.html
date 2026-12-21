@@ -30,7 +30,7 @@
     </a>
     <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" class="">Home</a><a href="dictionary.html" class="">Dictionary</a><a href="grammar.html" class="">Grammar</a><a href="phrasebook.html" class="">Phrasebook</a><a href="learn.html" class="">Learn</a><a href="tools.html" class="">Tools</a><a href="encyclopedia.html" class="" aria-label="Encyclopedia of Tripura">EOT<span class="nav-tip" aria-hidden="true">Encyclopedia of Tripura</span></a><a href="about.html" class="active">About</a></nav>
     <div class="nav-actions">
-      <a class="btn btn-primary btn-sm" href="dictionary.html">Explore words <span class="icon-arrow">→</span></a>
+      <a class="btn btn-primary btn-sm" href="https://yapiriscript.com">Explore Yapiri script <span class="icon-arrow">→</span></a>
       <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -43,7 +43,22 @@
 
 <section class="section" style="background:var(--cream)" id="roadmap"><div class="container content-grid"><nav class="side-nav"><strong>Roadmap</strong><a class="active" href="#phase1">Foundation</a><a href="#phase2">Learning</a><a href="#phase3">Publishing</a><a href="#phase4">Technology</a></nav><div class="content-main"><span class="section-kicker">Development roadmap</span><h2>Build in layers, not disconnected features.</h2><div class="timeline"><div class="timeline-item" id="phase1"><div class="timeline-dot">1</div><div class="timeline-card"><h3>Language foundation</h3><p>Dictionary entry model, grammar architecture, phrasebook, numerals, spelling rules, and editorial standards.</p></div></div><div class="timeline-item" id="phase2"><div class="timeline-dot">2</div><div class="timeline-card"><h3>Learning system</h3><p>Stable static lessons, guided practice, progress tracking, word-based reading, and teacher-ready materials.</p></div></div><div class="timeline-item" id="phase3"><div class="timeline-dot">3</div><div class="timeline-card"><h3>Publishing and translation</h3><p>Parallel readers, educational book translation workflows, style guides, terminology management, and reviewed content releases.</p></div></div><div class="timeline-item" id="phase4"><div class="timeline-dot">4</div><div class="timeline-card"><h3>Language technology</h3><p>Search, transliteration, spell-checking, keyboard support, OCR experiments, speech datasets, and machine translation research.</p></div></div></div></div></div></section>
 <section class="section" id="contribute"><div class="container"><span class="section-kicker">Community contribution</span><h2 class="section-title small">Many people can contribute without editing the website.</h2><p class="section-copy">Speakers, teachers, writers, and researchers can all contribute — every submission preserves who contributed it, where it came from, which variety it represents, and who reviewed it before anything is published. A structured contribution form is in development; until then, reach out directly to get involved.</p><div class="foundation-grid"><article class="foundation-card" style="min-height:300px"><div class="foundation-no">W</div><h3>Words</h3><p>Meanings, parts of speech, example sentences, related words, regional variants, and sources.</p></article><article class="foundation-card" style="min-height:300px"><div class="foundation-no">S</div><h3>Sentences</h3><p>Natural speech, translations, contexts, audio, speaker metadata, and consent.</p></article><article class="foundation-card" style="min-height:300px"><div class="foundation-no">R</div><h3>Review</h3><p>Editorial checking for spelling, grammar, meaning, dialect, cultural accuracy, and publication readiness.</p></article></div></div></section>
-<section class="section-sm"><div class="container"><div class="cta-panel"><div><h2>yapiriproject.com can become the public front door.</h2><p>Behind it, a structured editorial database should manage dictionary entries, grammar records, phrases and sentences, media, contributors, and release versions.</p></div><div class="cta-actions"><a class="btn btn-primary" href="dictionary.html">Explore the dictionary</a></div></div></div></section>
+  <section class="section-sm final-cta">
+    <div class="container">
+      <div class="cta-panel">
+        <div><h2>Every word preserved strengthens the future.</h2><p>Explore the language, learn the script, contribute your knowledge, and help build a lasting digital home for Kokborok.</p></div>
+        <div class="cta-actions"><button type="button" class="btn btn-primary" data-explore-toggle aria-expanded="false" aria-controls="explore-panel">Explore <span class="icon-arrow" aria-hidden="true">↓</span></button><a class="btn btn-outline" href="about.html#contribute">Contribute</a></div>
+        <nav class="explore-panel" id="explore-panel" aria-label="Explore the Yapiri Project" data-explore-panel>
+          <a href="dictionary.html"><strong>Dictionary</strong><span>Search by Kokborok word or English meaning</span></a>
+          <a href="grammar.html"><strong>Grammar</strong><span>How Kokborok sounds, words and sentences work</span></a>
+          <a href="phrasebook.html"><strong>Phrasebook</strong><span>Everyday phrases grouped by situation</span></a>
+          <a href="learn.html"><strong>Learn</strong><span>Read and write in Yapiri</span></a>
+          <a href="tools.html"><strong>Tools</strong><span>The Yapiri keyboard and converter</span></a>
+          <a href="encyclopedia.html"><strong>EOT</strong><span>The Encyclopedia of Tripura</span></a>
+        </nav>
+      </div>
+    </div>
+  </section>
 </main><footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
@@ -58,4 +73,5 @@
     </div>
     <div class="footer-bottom"><span>© <span data-year></span> Yapiri Project. Built for Kokborok.</span><span>Designed as an open, expandable language platform.</span></div>
   </div>
-</footer><script src="assets/js/main.js"></script></body></html>
+</footer><script src="assets/js/main.js"></script><script src="assets/js/explore.js" defer></script>
+</body></html>
