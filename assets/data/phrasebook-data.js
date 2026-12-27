@@ -318,7 +318,7 @@ window.PHRASEBOOK = {
     { category: "food", english: "Is there a place to eat nearby?", roman: "Ganagini chahthai nok da tong?", yapiri: "󱲬󱲠󱲳󱲠󱲬󱲢󱲳󱲢 󱲰󱲠󱳑󱲮󱲠󱲢 󱲳󱲤󱲩 󱲫󱲠 󱲨󱲤󱲵󱳏", audio: "", note: "" },
     { category: "food", english: "What food do you have?", roman: "Tamo chahmung chah nəng?", yapiri: "󱲨󱲠󱲲󱲤 󱲰󱲠󱳑󱲲󱲣󱲵 󱲰󱲠󱳑 󱲳󱲥󱲵󱳏", audio: "", note: "" },
     { category: "food", english: "One plate of rice, please.", roman: "Maini khlai kaisa, doh.", yapiri: "󱲲󱲠󱲢󱲳󱲢 󱲯󱲸󱲠󱲢 󱲩󱲠󱲢󱲶󱲠󱳋 󱲫󱲤󱳑󱳌", audio: "", note: "" },
-    { category: "food", english: "Two cups of tea, please.", roman: "Cha cupnəi, doh.", yapiri: "", audio: "", note: "" },
+    { category: "food", english: "Two cups of tea, please.", roman: "Cha cupnəi, doh.", yapiri: "󱲰󱲠 󱲩󱲣󱲧󱲳󱲥󱲢󱳋 󱲫󱲤󱳑󱳌", audio: "", note: "" },
     { category: "food", english: "No chilli, please.", roman: "Mosoya, doh.", yapiri: "󱲲󱲤󱲶󱲤󱲺󱲠󱳋 󱲫󱲤󱳑󱳌", audio: "", note: "" },
     { category: "food", english: "Please pack it for me.", roman: "Doh chuwi rigradi ani bagəi.", yapiri: "󱲫󱲤󱳑 󱲰󱲣󱲻󱲢 󱲷󱲢󱲬󱲷󱲠󱲫󱲢 󱲠󱲳󱲢 󱲪󱲠󱲬󱲥󱲢󱳌", audio: "", note: "" },
     { category: "food", english: "How much is one plate?", roman: "Kaisa khlaini bəsək rang?", yapiri: "󱲩󱲠󱲢󱲶󱲠 󱲯󱲸󱲠󱲢󱲳󱲢 󱲪󱲥󱲶󱲥󱲩 󱲷󱲠󱲵󱳏", audio: "", note: "" },
