@@ -132,7 +132,7 @@ window.PHRASEBOOK = {
     { category: "introducing", english: "Have we met before?", roman: "Chəng agirogo malaijak da wngkhamun?", yapiri: "󱲰󱲥󱲵 󱲠󱲬󱲢󱲷󱲤󱲬󱲤 󱲲󱲠󱲸󱲠󱲢󱲱󱲠󱲩 󱲫󱲠 󱲻󱲵󱲯󱲠󱲲󱲣󱲳󱳏", audio: "", note: "" },
     { category: "introducing", english: "What is your phone number?", roman: "Nini phone number tamo?", yapiri: "󱲳󱲢󱲳󱲢 󱲭󱲤󱲳󱲡 󱲳󱲣󱲲󱲪󱲡󱲷 󱲨󱲠󱲲󱲤󱳏", audio: "", note: "" },
     { category: "introducing", english: "My phone number is ___.", roman: "Ani phone number wngkha ___.", yapiri: "󱲠󱲳󱲢 󱲭󱲤󱲳󱲡 󱲳󱲣󱲲󱲪󱲡󱲷 󱲻󱲵󱲯󱲠 ___󱳌", audio: "", note: "" },
-    { category: "introducing", english: "May I take your photo?", roman: "Ani nini photo nahar da mano?", yapiri: "󱲠󱲳󱲢 󱲳󱲢󱲳󱲢 󱲭󱲤󱲨󱲤 󱲳󱲠󱲹󱲠󱲷 󱲫󱲠 󱲲󱲠󱲳󱲤󱳏", audio: "", note: "" },
+    { category: "introducing", english: "May I take your photo?", roman: "Ang nini photo nahar da mano?", yapiri: "󱲠󱲵 󱲳󱲢󱲳󱲢 󱲭󱲤󱲨󱲤 󱲳󱲠󱲹󱲠󱲷 󱲫󱲠 󱲲󱲠󱲳󱲤󱳏", audio: "", note: "" },
     { category: "introducing", english: "Let us keep in touch.", roman: "Chəng kohk sahorlai tonganə ta.", yapiri: "󱲰󱲥󱲵 󱲩󱲤󱳑󱲩 󱲶󱲠󱲹󱲤󱲷󱲸󱲠󱲢 󱲨󱲤󱲵󱲠󱲳󱲥 󱲨󱲠󱳌", audio: "", note: "" },
     { category: "introducing", english: "It was nice talking with you.", roman: "Nəngbai kohk ma saui belai kha tongthok kha.", yapiri: "󱲳󱲥󱲵󱲪󱲠󱲢 󱲩󱲤󱳑󱲩 󱲲󱲠 󱲶󱲠󱲣󱲢 󱲪󱲡󱲸󱲠󱲢 󱲯󱲠 󱲨󱲤󱲵󱲮󱲤󱲩 󱲯󱲠󱳌", audio: "", note: "" },
     { category: "introducing", english: "I hope we meet again.", roman: "Ang kha khaio chəng tei waisa malaiphinai hinəi.", yapiri: "󱲠󱲵 󱲯󱲠 󱲯󱲠󱲢󱲤 󱲰󱲥󱲵 󱲨󱲡󱲢 󱲻󱲠󱲢󱲶󱲠 󱲲󱲠󱲸󱲠󱲢󱲭󱲢󱲳󱲠󱲢 󱲹󱲢󱲳󱲥󱲢󱳌", audio: "", note: "" }
