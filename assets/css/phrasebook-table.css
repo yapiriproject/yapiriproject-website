@@ -1,0 +1,100 @@
+/* Kokborok Phrasebook: table layout (replaces the card list on phrasebook.html) */
+.pb-wrap{
+  margin-top:22px;
+  background:#fff;
+  border:1px solid var(--line,#e4e0d4);
+  border-radius:18px;
+  overflow:clip;
+  box-shadow:0 1px 2px rgba(23,53,46,.05),0 18px 40px -24px rgba(23,53,46,.30);
+  scroll-margin-top:calc(var(--pb-sticky-top,0px) + 16px);
+}
+.pb-wrap[hidden]{display:none}
+.pb-table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:1rem;line-height:1.5}
+.pb-c-no{width:68px}
+.pb-c-en{width:30%}
+.pb-c-rm{width:32%}
+
+.pb-table thead th{
+  position:sticky;top:var(--pb-sticky-top,0px);z-index:2;
+  background:var(--cream,#f6f2e8);
+  color:#17352e;
+  text-align:left;
+  font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+  padding:15px 20px;
+  border-bottom:1px solid var(--line,#e4e0d4);
+}
+.pb-table thead th.pb-no{text-align:right;padding-right:8px}
+
+.pb-table tbody td{
+  padding:16px 20px;
+  vertical-align:top;
+  border-bottom:1px solid rgba(23,53,46,.08);
+  overflow-wrap:anywhere;
+}
+.pb-table tbody tr.pb-row:last-child td{border-bottom:0}
+.pb-table tbody tr.pb-row{transition:background-color .15s ease}
+.pb-table tbody tr.pb-row:hover{background:rgba(23,53,46,.035)}
+
+.pb-table td.pb-no{
+  text-align:right;padding-right:8px;
+  color:rgba(23,53,46,.45);
+  font-size:.85rem;font-variant-numeric:tabular-nums;letter-spacing:.02em;
+  padding-top:19px;
+}
+.pb-table td.pb-en{color:#1e2a27;font-weight:500}
+.pb-table td.pb-rm{color:#17352e;font-weight:600}
+.pb-table .pb-note{margin-top:5px;font-size:.85rem;font-weight:400;color:rgba(30,42,39,.62)}
+.pb-table .play-btn{margin-left:10px;vertical-align:middle}
+
+/* Yapiri script: the font itself comes from the site's .sentence-script rule */
+.pb-table td.pb-ys{padding-top:13px}
+.pb-table td .sentence-script{
+  margin:0;padding:0;border:0;background:none;
+  font-size:1.05rem;line-height:1.9;color:#17352e;
+}
+
+.pb-table tr.pb-group td{
+  padding:11px 20px;
+  background:rgba(23,53,46,.045);
+  border-top:1px solid rgba(23,53,46,.08);
+  border-bottom:1px solid rgba(23,53,46,.08);
+  color:#17352e;font-size:.8rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+}
+.pb-table tr.pb-group:first-child td{border-top:0}
+.pb-table tr.pb-group .pb-group-count{float:right;font-weight:500;letter-spacing:.02em;text-transform:none;color:rgba(23,53,46,.55)}
+
+.pb-pager{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:24px}
+.pb-pager[hidden]{display:none}
+.pb-page{
+  min-width:42px;height:42px;padding:0 12px;
+  font:inherit;font-size:.92rem;color:#17352e;
+  background:#fff;border:1px solid var(--line,#e4e0d4);border-radius:11px;cursor:pointer;
+  transition:background-color .15s ease,border-color .15s ease;
+}
+.pb-page:hover:not(:disabled):not([aria-current="page"]){background:rgba(23,53,46,.05);border-color:rgba(23,53,46,.3)}
+.pb-page[aria-current="page"]{background:#17352e;border-color:#17352e;color:#fff;cursor:default}
+.pb-page:disabled{opacity:.4;cursor:default}
+.pb-page:focus-visible,.pb-table .play-btn:focus-visible{outline:2px solid #17352e;outline-offset:2px}
+.pb-gap{align-self:center;color:rgba(23,53,46,.5);padding:0 2px}
+
+.pb-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Phones: each row becomes a small stacked entry */
+@media (max-width:720px){
+  .pb-wrap{border-radius:14px}
+  .pb-table,.pb-table tbody,.pb-table tr,.pb-table td{display:block;width:auto}
+  .pb-table colgroup{display:none}
+  .pb-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .pb-table tbody tr.pb-row{position:relative;padding:16px 18px 18px;border-bottom:1px solid rgba(23,53,46,.08)}
+  .pb-table tbody tr.pb-row:last-child{border-bottom:0}
+  .pb-table tbody td{padding:0;border:0}
+  .pb-table td.pb-no{position:absolute;top:17px;right:18px;padding:0;font-size:.78rem}
+  .pb-table td.pb-en{padding-right:34px;font-weight:600;font-size:1.02rem}
+  .pb-table td.pb-rm,.pb-table td.pb-ys{margin-top:10px;padding-top:0}
+  .pb-table td[data-label]::before{
+    content:attr(data-label);display:block;margin-bottom:2px;
+    font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(23,53,46,.5);
+  }
+  .pb-table tr.pb-group td{padding:10px 18px}
+}
+@media (prefers-reduced-motion:reduce){.pb-table tbody tr.pb-row,.pb-page{transition:none}}
