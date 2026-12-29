@@ -1049,7 +1049,7 @@ window.PHRASEBOOK = {
     { category: "time", english: "We will meet in the evening.", roman: "Sarigo malaianə chəng.", yapiri: "󱲶󱲠󱲷󱲢󱲬󱲤 󱲲󱲠󱲸󱲠󱲢󱲠󱲳󱲥 󱲰󱲥󱲵󱳌", audio: "", note: "" },
     { category: "time", english: "I cannot sleep at night.", roman: "Ang horo muktrəi manya.", yapiri: "󱲠󱲵 󱲹󱲤󱲷󱲤 󱲲󱲣󱲩󱲨󱲷󱲥󱲢 󱲲󱲠󱲳󱲺󱲠󱳌", audio: "", note: "" },
     { category: "time", english: "The whole day passed.", roman: "Bebak sal thang paikha.", yapiri: "󱲪󱲡󱲪󱲠󱲩 󱲶󱲠󱲸 󱲮󱲠󱲵 󱲧󱲠󱲢󱲯󱲠󱳌", audio: "", note: "" },
-    { category: "time", english: "I was awake all night.", roroman: "Ang hopungno sichajak.", yapiri: "󱲠󱲵 󱲹󱲤󱲧󱲣󱲵󱲳󱲤 󱲶󱲢󱲰󱲠󱲱󱲠󱲩󱳌", audio: "", note: "" },
+    { category: "time", english: "I was awake all night.", roman: "Ang hopungno sichajak.", yapiri: "󱲠󱲵 󱲹󱲤󱲧󱲣󱲵󱲳󱲤 󱲶󱲢󱲰󱲠󱲱󱲠󱲩󱳌", audio: "", note: "" },
     { category: "time", english: "What day is it today?", roman: "Bo sal tini?", yapiri: "󱲪󱲤 󱲶󱲠󱲸 󱲨󱲢󱲳󱲢󱳏", audio: "", note: "" },
     { category: "time", english: "Today is Sunday.", roman: "Tini satung tungkha.", yapiri: "󱲨󱲢󱲳󱲢 󱲶󱲠󱲨󱲣󱲵 󱲨󱲣󱲵󱲯󱲠󱳌", audio: "", note: "" },
     { category: "time", english: "Tomorrow is Monday.", roman: "Khəna wangkha Tangsal.", yapiri: "󱲯󱲥󱲳󱲠 󱲻󱲠󱲵󱲯󱲠 󱲨󱲠󱲵󱲶󱲠󱲸󱳌", audio: "", note: "" },
