@@ -1,4 +1,4 @@
-// DATA VERSION: 1399 phrases (29 Dec 2026)
+// DATA VERSION: 1400 phrases (29 Dec 2026)
 /*
   Kokborok Phrasebook data
   ------------------------
@@ -1035,6 +1035,7 @@ window.PHRASEBOOK = {
     { category: "farming", english: "Take a break.", roman: "Leladi.", yapiri: "󱲸󱲡󱲸󱲠󱲫󱲢󱳌", audio: "", note: "" },
     { category: "farming", english: "Who will do this work?", roman: "O samung sabo khainai?", yapiri: "󱲤 󱲶󱲠󱲲󱲣󱲵 󱲶󱲠󱲪󱲤 󱲯󱲠󱲢󱲳󱲠󱲢󱳏", audio: "", note: "" },
     { category: "farming", english: "I will do it myself.", roman: "Ang sak-sak khainai.", yapiri: "󱲠󱲵 󱲶󱲠󱲩-󱲶󱲠󱲩 󱲯󱲠󱲢󱲳󱲠󱲢󱳌", audio: "", note: "" },
+    { category: "farming", english: "Hard work brings results.", roman: "Kaham khai samung tang khai kəplai wngnai.", yapiri: "󱲩󱲠󱲹󱲠󱲲 󱲯󱲠󱲢 󱲶󱲠󱲲󱲣󱲵 󱲨󱲠󱲵 󱲯󱲠󱲢 󱲩󱲥󱲧󱲸󱲠󱲢 󱲻󱲵󱲳󱲠󱲢󱳌", audio: "", note: "" },
     { category: "farming", english: "Work first, then rest.", roman: "Samung tangadi səkang, aboni ulo leladi.", yapiri: "󱲶󱲠󱲲󱲣󱲵 󱲨󱲠󱲵󱲠󱲫󱲢 󱲶󱲥󱲩󱲠󱲵󱳋 󱲠󱲪󱲤󱲳󱲢 󱲣󱲸󱲤 󱲸󱲡󱲸󱲠󱲫󱲢󱳌", audio: "", note: "" },
     { category: "time", english: "What time is it?", roman: "Jora bəsək wngkha?", yapiri: "󱲱󱲤󱲷󱲠 󱲪󱲥󱲶󱲥󱲩 󱲻󱲵󱲯󱲠󱳏", audio: "", note: "" },
     { category: "time", english: "It is one o'clock.", roman: "Sa jora wngkha.", yapiri: "󱲶󱲠 󱲱󱲤󱲷󱲠 󱲻󱲵󱲯󱲠󱳌", audio: "", note: "" },
