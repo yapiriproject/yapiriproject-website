@@ -1,3 +1,4 @@
+// DATA VERSION: 1087 phrases, includes time #80 'Chini sai kom tongo.' (29 Dec 2026)
 /*
   Kokborok Phrasebook data
   ------------------------
