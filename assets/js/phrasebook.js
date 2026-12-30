@@ -110,7 +110,14 @@
       rm.dataset.label = 'Roman Kokborok';
       const rmText = make('span', '', p.roman);
       rmText.lang = 'trp';
-      rm.appendChild(rmText);
+      if (p.alt) {
+        const row = make('div', 'pb-pair');
+        row.appendChild(make('span', 'pb-tag', p.mainLabel));
+        row.appendChild(rmText);
+        rm.appendChild(row);
+      } else {
+        rm.appendChild(rmText);
+      }
       if (p.audio) {
         const play = make('button', 'play-btn', '▶');
         play.type = 'button';
@@ -118,12 +125,32 @@
         play.setAttribute('aria-label', 'Play pronunciation: ' + p.roman);
         rm.appendChild(play);
       }
+      if (p.alt) {
+        const row = make('div', 'pb-pair pb-alt');
+        row.appendChild(make('span', 'pb-tag', p.altLabel));
+        const alt = make('span', '', p.alt);
+        alt.lang = 'trp';
+        row.appendChild(alt);
+        rm.appendChild(row);
+        rm.appendChild(make('div', 'pb-note', 'Kokborok has no general word for ' + p.altLabel.replace('younger ', '') + '.'));
+      }
       if (p.note) rm.appendChild(make('div', 'pb-note', p.note));
       tr.appendChild(rm);
 
       const ys = make('td', 'pb-ys');
       ys.dataset.label = 'Yapiri script';
-      if (p.yapiri) ys.appendChild(make('div', 'sentence-script', p.yapiri));
+      if (p.alt) {
+        const r1 = make('div', 'pb-pair');
+        r1.appendChild(make('span', 'pb-tag', p.mainLabel));
+        r1.appendChild(make('div', 'sentence-script', p.yapiri));
+        ys.appendChild(r1);
+        const r2 = make('div', 'pb-pair pb-alt');
+        r2.appendChild(make('span', 'pb-tag', p.altLabel));
+        r2.appendChild(make('div', 'sentence-script', p.altYapiri));
+        ys.appendChild(r2);
+      } else if (p.yapiri) {
+        ys.appendChild(make('div', 'sentence-script', p.yapiri));
+      }
       tr.appendChild(ys);
       body.appendChild(tr);
     });
@@ -173,7 +200,7 @@
     const shown = phrases.filter((p) => {
       if (active !== 'all' && p.category !== active) return false;
       if (!query) return true;
-      return [p.english, p.roman, p.yapiri || '', p.note || ''].join(' ').toLowerCase().includes(query);
+      return [p.english, p.roman, p.yapiri || '', p.alt || '', p.note || ''].join(' ').toLowerCase().includes(query);
     });
 
     const pages = Math.max(1, Math.ceil(shown.length / PAGE_SIZE));
