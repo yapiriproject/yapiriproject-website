@@ -106,3 +106,9 @@
   .pb-table tr.pb-group td{padding:0;background:none;border:0;font-size:.72rem}
 }
 @media (prefers-reduced-motion:reduce){.pb-table tbody tr.pb-row,.pb-page{transition:none}}
+
+
+.pb-table .pb-pair{display:flex;align-items:baseline;gap:8px}
+.pb-table .pb-pair+.pb-pair{margin-top:6px}
+.pb-table .pb-tag{flex:none;font-size:.68rem;font-weight:600;line-height:1;padding:3px 7px;border-radius:999px;background:rgba(30,42,39,.08);color:rgba(30,42,39,.62);white-space:nowrap}
+.pb-table .pb-alt,.pb-table .pb-alt .sentence-script{font-weight:400;color:rgba(30,42,39,.6)}
