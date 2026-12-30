@@ -243,7 +243,7 @@ window.PHRASEBOOK = {
     { category: "family", english: "I look after my parents.", roman: "Ang ani maphasongno naikani khaio.", yapiri: "󱲠󱲵 󱲠󱲳󱲢 󱲲󱲠󱲭󱲠󱲶󱲤󱲵󱲳󱲤 󱲳󱲠󱲢󱲩󱲠󱲳󱲢 󱲯󱲠󱲢󱲤󱳌", audio: "", note: "" },
     { category: "family", english: "My mother is cooking.", roman: "Ani ama songəi tongo.", yapiri: "󱲠󱲳󱲢 󱲠󱲲󱲠 󱲶󱲤󱲵󱲥󱲢 󱲨󱲤󱲵󱲤󱳌", audio: "", note: "" },
     { category: "family", english: "My father has gone to the field.", roman: "Ani apha habao thangkha.", yapiri: "󱲠󱲳󱲢 󱲠󱲭󱲠 󱲹󱲠󱲪󱲠󱲤 󱲮󱲠󱲵󱲯󱲠󱳌", audio: "", note: "" },
-    { category: "family", english: "My grandmother tells us stories.", roman: "Ani achəi chəngno kerang kothoma sai khəna rio.", yapiri: "󱲠󱲳󱲢 󱲠󱲰󱲥󱲢 󱲰󱲥󱲵󱲳󱲤 󱲩󱲡󱲷󱲠󱲵 󱲩󱲤󱲮󱲤󱲲󱲠 󱲶󱲠󱲢 󱲯󱲥󱲳󱲠 󱲷󱲢󱲤󱳌", audio: "", note: "" },
+    { category: "family", english: "My grandmother tells us stories.", roman: "Ani achəi chəngno kerang-kothomarok saui khəna rio.", yapiri: "󱲠󱲳󱲢 󱲠󱲰󱲥󱲢 󱲰󱲥󱲵󱲳󱲤 󱲩󱲡󱲷󱲠󱲵-󱲩󱲤󱲮󱲤󱲲󱲠󱲷󱲤󱲩 󱲶󱲠󱲣󱲢 󱲯󱲥󱲳󱲠 󱲷󱲢󱲤󱳌", audio: "", note: "" },
     { category: "family", english: "My grandfather is still strong.", roman: "Ani achu tabukbo phan gənang kho.", yapiri: "󱲠󱲳󱲢 󱲠󱲰󱲣 󱲨󱲠󱲪󱲣󱲩󱲪󱲤 󱲭󱲠󱲳 󱲬󱲥󱲳󱲠󱲵 󱲯󱲤󱳌", audio: "", note: "" },
     { category: "family", english: "Respect your elders.", roman: "Okrano borom ridi.", yapiri: "󱲤󱲩󱲷󱲠󱲳󱲤 󱲪󱲤󱲷󱲤󱲲 󱲷󱲢󱲫󱲢󱳌", audio: "", note: "" },
     { category: "family", english: "Listen to your mother.", roman: "Nini nəma ni kohk khənadi.", yapiri: "󱲳󱲢󱲳󱲢 󱲳󱲥󱲲󱲠 󱲳󱲢 󱲩󱲤󱳑󱲩 󱲯󱲥󱲳󱲠󱲫󱲢󱳌", audio: "", note: "" },
