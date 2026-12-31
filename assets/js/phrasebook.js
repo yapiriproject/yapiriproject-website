@@ -112,7 +112,7 @@
       rmText.lang = 'trp';
       if (p.alt) {
         const row = make('div', 'pb-pair');
-        row.appendChild(make('span', 'pb-tag', p.mainLabel));
+        if (p.mainLabel) row.appendChild(make('span', 'pb-tag', p.mainLabel));
         row.appendChild(rmText);
         rm.appendChild(row);
       } else {
@@ -132,7 +132,7 @@
         alt.lang = 'trp';
         row.appendChild(alt);
         rm.appendChild(row);
-        rm.appendChild(make('div', 'pb-note', 'Kokborok has no general word for ' + p.altLabel.replace('younger ', '') + '.'));
+        if (/^younger /.test(p.altLabel)) rm.appendChild(make('div', 'pb-note', 'Kokborok has no general word for ' + p.altLabel.replace('younger ', '') + '.'));
       }
       if (p.note) rm.appendChild(make('div', 'pb-note', p.note));
       tr.appendChild(rm);
@@ -141,7 +141,7 @@
       ys.dataset.label = 'Yapiri script';
       if (p.alt) {
         const r1 = make('div', 'pb-pair');
-        r1.appendChild(make('span', 'pb-tag', p.mainLabel));
+        if (p.mainLabel) r1.appendChild(make('span', 'pb-tag', p.mainLabel));
         r1.appendChild(make('div', 'sentence-script', p.yapiri));
         ys.appendChild(r1);
         const r2 = make('div', 'pb-pair pb-alt');
